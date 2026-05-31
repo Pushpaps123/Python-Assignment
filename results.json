@@ -1,0 +1,82 @@
+[
+    {
+        "claim_id": 1,
+        "description": "My car was rear-ended at a traffic signal during heavy rain. The bumper and tail lights were damaged badly.",
+        "claim_type": "motor",
+        "tone": "calm",
+        "legal_action_mentioned": "no",
+        "provider_used": "llama-3.3-70b-versatile"
+    },
+    {
+        "claim_id": 2,
+        "description": "A kitchen fire caused smoke damage throughout the apartment and destroyed several appliances.",
+        "claim_type": "property",
+        "tone": "calm",
+        "legal_action_mentioned": "no",
+        "provider_used": "llama-3.3-70b-versatile"
+    },
+    {
+        "claim_id": 3,
+        "description": "A customer slipped on a wet floor in our grocery store and suffered a minor back injury.",
+        "claim_type": "liability",
+        "tone": "calm",
+        "legal_action_mentioned": "no",
+        "provider_used": "llama-3.3-70b-versatile"
+    },
+    {
+        "claim_id": 4,
+        "description": "Someone broke into my parked vehicle overnight and stole the dashboard system and personal belongings.",
+        "claim_type": "motor",
+        "tone": "calm",
+        "legal_action_mentioned": "no",
+        "provider_used": "llama-3.3-70b-versatile"
+    },
+    {
+        "claim_id": 5,
+        "description": "The roof of our house started leaking after the recent storm, damaging the bedroom ceiling and furniture.",
+        "claim_type": "property",
+        "tone": "calm",
+        "legal_action_mentioned": "no",
+        "provider_used": "llama-3.3-70b-versatile"
+    },
+    {
+        "claim_id": 6,
+        "description": "I was hit by another driver who fled the scene. I need urgent assistance because my vehicle is unusable.",
+        "claim_type": "motor",
+        "tone": "urgent",
+        "legal_action_mentioned": "no",
+        "provider_used": "llama-3.3-70b-versatile"
+    },
+    {
+        "claim_id": 7,
+        "description": "One of our delivery drivers accidentally damaged a client's front gate while reversing the company van.",
+        "claim_type": "liability",
+        "tone": "calm",
+        "legal_action_mentioned": "no",
+        "provider_used": "llama-3.3-70b-versatile"
+    },
+    {
+        "claim_id": 8,
+        "description": "There was water damage in my office after a pipe burst over the weekend. Several computers stopped working.",
+        "claim_type": "property",
+        "tone": "calm",
+        "legal_action_mentioned": "no",
+        "provider_used": "llama-3.3-70b-versatile"
+    },
+    {
+        "claim_id": 9,
+        "description": "I\u2019m not sure if this should be covered, but after the incident at the parking garage, both parties are blaming each other and lawyers may get involved.",
+        "claim_type": "motor",
+        "tone": "calm",
+        "legal_action_mentioned": "yes",
+        "provider_used": "llama-3.3-70b-versatile"
+    },
+    {
+        "claim_id": 10,
+        "description": "A tree branch fell onto my SUV during strong winds last night, cracking the windshield and denting the hood.",
+        "claim_type": "motor",
+        "tone": "calm",
+        "legal_action_mentioned": "no",
+        "provider_used": "llama-3.3-70b-versatile"
+    }
+]
